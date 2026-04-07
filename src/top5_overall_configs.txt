@@ -1,0 +1,30 @@
+=================================================================
+🌟 Overall Best Configurations (Based on Rank Sum of All 8 Metrics)
+Log File: MMKG-clothing-Mar-27-2026-15-53-44.log
+=================================================================
+
+👑 Overall Rank 1 (Total Rank Penalty: 31)
+Hyperparameters: n_layers=2, kg_layer_n=1, knn_k=10, reg_weight=0.1, kg_reg_weight=0.0001
+Test Recall : @5=0.0411  |  @10=0.0635  |  @20=0.0926  |  @50=0.1438
+Test NDCG   : @5=0.0270  |  @10=0.0343  |  @20=0.0417  |  @50=0.0519
+
+👑 Overall Rank 2 (Total Rank Penalty: 34)
+Hyperparameters: n_layers=2, kg_layer_n=1, knn_k=10, reg_weight=0.1, kg_reg_weight=1e-06
+Test Recall : @5=0.0411  |  @10=0.0636  |  @20=0.0926  |  @50=0.1438
+Test NDCG   : @5=0.0270  |  @10=0.0343  |  @20=0.0416  |  @50=0.0519
+
+👑 Overall Rank 3 (Total Rank Penalty: 38)
+Hyperparameters: n_layers=2, kg_layer_n=1, knn_k=10, reg_weight=0.1, kg_reg_weight=1e-05
+Test Recall : @5=0.0411  |  @10=0.0635  |  @20=0.0925  |  @50=0.1439
+Test NDCG   : @5=0.0270  |  @10=0.0343  |  @20=0.0417  |  @50=0.0519
+
+👑 Overall Rank 4 (Total Rank Penalty: 101)
+Hyperparameters: n_layers=2, kg_layer_n=1, knn_k=7, reg_weight=0.1, kg_reg_weight=0.0001
+Test Recall : @5=0.0408  |  @10=0.0633  |  @20=0.0925  |  @50=0.1410
+Test NDCG   : @5=0.0269  |  @10=0.0342  |  @20=0.0416  |  @50=0.0513
+
+👑 Overall Rank 5 (Total Rank Penalty: 110)
+Hyperparameters: n_layers=1, kg_layer_n=3, knn_k=7, reg_weight=0.1, kg_reg_weight=1e-06
+Test Recall : @5=0.0413  |  @10=0.0635  |  @20=0.0926  |  @50=0.1396
+Test NDCG   : @5=0.0273  |  @10=0.0345  |  @20=0.0418  |  @50=0.0512
+

@@ -1,0 +1,32 @@
+# 超参数配置
+is_multimodal_model: True
+embedding_size: 64
+use_image: True
+use_text: True
+use_review: False
+use_llm: False
+use_kg: True
+use_kg_loss : True
+indices_k: 10
+item_n_layers : 1
+mm_image_weight: 0.1
+batch_size_kg: 2048
+
+# n_layers: [1, 2, 3, 4]
+# kg_layer_n : [1, 2, 3, 4]
+# knn_k: [5, 7, 10]
+# reg_weight: [1e-1, 1e-2, 1e-3]
+# kg_reg_weight : [1e-4, 1e-05, 1e-6]
+# hyper_parameters: [n_layers, kg_layer_n, knn_k, reg_weight, kg_reg_weight]
+
+# ==========================================
+# 🏆 锁定 SOTA 最优参数 (综合第一名的组合)
+# ==========================================
+n_layers: 2
+kg_layer_n: 1
+knn_k: 10
+reg_weight: 0.1        
+kg_reg_weight: 0.0001
+
+# 👇 极其重要：注释掉或删除下面这行网格搜索的触发列表 👇
+hyper_parameters: []
